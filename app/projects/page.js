@@ -1,10 +1,11 @@
+import Link from 'next/link';
 import Footer from '../components/Footer';
 import LongIslandEmpireSection from '../components/LongIslandEmpireSection';
 import InteriorPageFade from '../components/InteriorPageFade';
 
 export const metadata = {
   title: 'Projects — Ted Solomon',
-  description: 'Projects by Ted Solomon — Vision Quest newsletter, Catalyft mobile app, Meeting Cost Calculator, and Long Island Empire Baseball.',
+  description: 'Projects by Ted Solomon — Vision Quest newsletter, Catalyft mobile app, Meeting Cost Calculator, House Hunt Tracker, and Long Island Empire Baseball.',
 };
 
 export default function Projects() {
@@ -82,6 +83,23 @@ export default function Projects() {
             <span className="tag">Productivity</span>
           </div>
           <a href="/tools/meeting-cost-calculator" className="btn-secondary">Open Calculator →</a>
+        </div>
+      </section>
+
+      <section className="project-full">
+        <div className="section-label">Web App</div>
+        <div>
+          <h2 className="project-full-name">House Hunt Tracker</h2>
+          <p className="project-full-desc">
+            One shared list for everyone in a house hunt: buyers, agent and opinionated relatives.
+            Same house, two links, one card.
+          </p>
+          <div className="project-full-tags">
+            <span className="tag">Next.js</span>
+            <span className="tag">Supabase</span>
+            <span className="tag">Vercel</span>
+          </div>
+          <Link href="/projects/house-hunt-tracker" className="btn-secondary">See the project →</Link>
         </div>
       </section>
 
