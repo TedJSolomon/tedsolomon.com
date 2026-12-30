@@ -3,10 +3,12 @@
 _Last updated: 2026-09-27 by orchestrator_
 
 ## Now
+- _house-hunt-tracker-page_ — branch `feature/house-hunt-tracker-page` (off `main`) — stage: PR — project page at `/projects/house-hunt-tracker` with a reel and screenshots, plus an entry on the home and projects pages. Security `docs/security/house-hunt-tracker-page.md`. When Ted owns tedsolomon.com, update `metadataBase` in the page and the reel's end card.
 - _dashboard-auth_ — branch `feature/dashboard-auth` (off `chore/adopt-team`) — stage: PR (QA PASS, security CLEAR WITH NOTES) — PRD `docs/prd/dashboard-auth.md` ([Asana](https://app.asana.com/1/201180046394194/project/1218933205708679/task/1218931003822837)). Design skipped (backend-only, login UX unchanged).
 - _adopt-team_ — branch `chore/adopt-team` — stage: PR — onboarding docs (CLAUDE.md, STATUS.md, docs folders)
 
 ## Waiting on CEO
+- 🛑 Gate 4 for _house-hunt-tracker-page_ — review the preview, then merge
 - 🛑 Gate 4 for _dashboard-auth_ — review preview + merge PR (merge the adopt-team PR first)
 - 🛑 Gate 4 for _adopt-team_ — review and merge the onboarding PR
 

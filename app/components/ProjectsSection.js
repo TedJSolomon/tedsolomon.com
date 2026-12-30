@@ -50,6 +50,17 @@ const PROJECTS = [
     href: null,
     external: false,
   },
+  {
+    index: '05',
+    name: 'House Hunt Tracker',
+    type: 'Web App',
+    status: 'LIVE',
+    description:
+      'One shared list for everyone in a house hunt: buyers, agent and opinionated relatives. Same house, two links, one card.',
+    stack: ['Next.js', 'Supabase', 'Vercel'],
+    href: '/projects/house-hunt-tracker',
+    external: false,
+  },
 ];
 
 const BADGE_STYLES = {
