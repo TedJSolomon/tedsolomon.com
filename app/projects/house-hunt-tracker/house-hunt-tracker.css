@@ -7,15 +7,12 @@
 .hht .page-hero .hht-intro { color: var(--bone); opacity: 0.8; }
 .hht .page-hero .hht-under { color: var(--bone); opacity: 0.8; font-size: 1rem; line-height: 1.6; }
 
-.hht-cta { display: flex; flex-wrap: wrap; gap: 1rem; margin: 2rem 0 1.25rem; }
+.hht-cta { margin: 2rem 0 1.25rem; }
 .hht-btn { font-family: var(--font-jetbrains-mono), monospace; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; text-decoration: none; padding: 0.95rem 2rem; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; }
-.hht-btn-chrome { background: var(--chrome-metal); background-size: 200% 100%; background-position: 0% 50%; color: var(--void); font-weight: 500; box-shadow: inset 0 1px 0 rgba(255,255,255,0.65), 0 2px 14px rgba(184,196,212,0.15); transition: background-position 0.5s ease, box-shadow 0.3s ease; }
-.hht-btn-chrome:hover { background-position: 100% 50%; box-shadow: inset 0 1px 0 rgba(255,255,255,0.65), 0 6px 28px rgba(184,196,212,0.3); }
 .hht-btn-ghost { border: 1px solid var(--steel); color: var(--bone); transition: border-color 0.3s ease, color 0.3s ease; }
 .hht-btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
 
 .hht .project-full { grid-template-columns: 200px minmax(0, 1fr); border-top: 1px solid var(--border); }
-.hht #reel { scroll-margin-top: 58px; }
 .hht .section-label { font-weight: 400; color: var(--muted); }
 .hht-desc { font-size: 1.05rem; line-height: 1.85; max-width: 600px; }
 
@@ -57,7 +54,7 @@
 }
 @media (max-width: 480px) {
   .hht .page-hero { padding-top: 6rem; }
-  .hht-cta { flex-direction: column; gap: 0.75rem; margin-top: 1.75rem; }
+  .hht-cta { margin-top: 1.75rem; }
   .hht-cta .hht-btn, .hht-way .hht-btn { width: 100%; }
   .hht-btn { padding: 0.95rem 1rem; }
 }

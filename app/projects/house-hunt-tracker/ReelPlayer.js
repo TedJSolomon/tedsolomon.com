@@ -1,13 +1,11 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import Image from 'next/image';
-import { useLenis } from '../../components/SmoothScroll';
 
 const VIDEO = '/projects/house-hunt-tracker/reel.mp4';
 const STILL = '/projects/house-hunt-tracker/reel-still.jpg';
-const PLAY_EVENT = 'hht:play-reel';
 
 const IDLE = 'Has music. Reads fine with the sound off.';
 const LOADING = 'Loading the reel...';
@@ -21,26 +19,6 @@ function PlayChip() {
       </svg>
       45 sec
     </span>
-  );
-}
-
-// A link to the reel section that also starts the video.
-export function WatchReelLink({ className, children }) {
-  const lenis = useLenis();
-
-  function handleClick(e) {
-    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    // Following the fragment would move focus off the video.
-    e.preventDefault();
-    window.dispatchEvent(new Event(PLAY_EVENT));
-    // With smooth scrolling on, SmoothScroll.js handles this click itself.
-    if (!lenis) document.getElementById('reel')?.scrollIntoView();
-  }
-
-  return (
-    <a className={className} href="#reel" onClick={handleClick}>
-      {children}
-    </a>
   );
 }
 
@@ -75,11 +53,6 @@ export default function ReelPlayer() {
     });
     if (hadFocus) buttonRef.current.focus({ preventScroll: true });
   }
-
-  useEffect(() => {
-    window.addEventListener(PLAY_EVENT, play);
-    return () => window.removeEventListener(PLAY_EVENT, play);
-  }, []);
 
   return (
     <>

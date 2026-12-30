@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Footer from '../../components/Footer';
 import InteriorPageFade from '../../components/InteriorPageFade';
 import Reveal from '../../components/Reveal';
-import ReelPlayer, { WatchReelLink } from './ReelPlayer';
+import ReelPlayer from './ReelPlayer';
 import './house-hunt-tracker.css';
 
 const APP_URL = 'https://house-hunt-tracker-pi.vercel.app';
@@ -80,13 +80,12 @@ export default function HouseHuntTracker() {
             <h1>House Hunt Tracker</h1>
             <p className="hht-intro">{DESCRIPTION}</p>
             <div className="hht-cta">
-              <WatchReelLink className="hht-btn hht-btn-chrome">Watch the reel (45 sec)</WatchReelLink>
               <SignIn />
             </div>
             <p className="hht-under">Already joined? Sign in with your email. You don&apos;t need your invite again.</p>
           </header>
 
-          <section className="project-full" id="reel" aria-labelledby="reel-h">
+          <section className="project-full" aria-labelledby="reel-h">
             <h2 className="section-label" id="reel-h">The reel</h2>
             <div>
               <Reveal>
